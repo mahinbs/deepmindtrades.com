@@ -1,5 +1,5 @@
 import React from 'react';
-import { useForm, Controller } from "react-hook-form";
+import { Controller } from "react-hook-form";
 import { Button } from "../../../components/ui/button";
 import {
   Dialog,
@@ -8,7 +8,6 @@ import {
   DialogClose,
 } from "../../../components/ui/dialog";
 import { Input } from "../../../components/ui/input";
-import { Label } from "../../../components/ui/label";
 import {
   Select,
   SelectContent,
@@ -30,7 +29,8 @@ export interface EnquiryFormValues {
 interface EnquiryModalProps {
   isOpen: boolean;
   onOpenChange: (open: boolean) => void;
-  onSubmit: (data: EnquiryFormValues) => Promise<void>;
+  /** Form submit handler (receives the form event; parent typically passes react-hook-form's handleSubmit(callback)). */
+  onSubmit: React.FormEventHandler<HTMLFormElement>;
   isSubmitting: boolean;
   control: any;
   register: any;

@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { useNavigate } from "react-router-dom";
 
@@ -42,7 +42,7 @@ const AiStockPrediction = () => {
     defaultValues: { name: "", email: "", phone: "", message: "", plan: "" },
   });
 
-  const handleFormSubmit = async (data: EnquiryFormValues) => {
+  const handleFormSubmit = async (_data: EnquiryFormValues) => {
     setIsSubmitting(true);
     try {
       // Mock submission for now - replace with actual endpoint
