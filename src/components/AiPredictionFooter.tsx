@@ -18,8 +18,7 @@ const AiPredictionFooter: React.FC = () => {
             {/* Brand Column */}
             <div className="md:col-span-2">
                 <Link to="/" className="inline-block mb-6">
-                    {/* <img src="/logo.png" alt="deepmindtrades.com" className="w-40" /> */}
-                    <h1 className="text-2xl font-bold">DeepMindTrades</h1>
+                    <img src="/logo.png" alt="deepmindtrades.com" className="w-44" />
                 </Link>
                 <p className="text-gray-400 text-sm leading-relaxed max-w-sm mb-6">
                     Advanced AI-powered market analysis providing probability-based predictions for serious traders. Stop guessing, start calculating.
